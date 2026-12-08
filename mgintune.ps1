@@ -14,10 +14,9 @@ foreach ($device in $devices) {
         deviceName      = $device.DeviceName
         # char to int, clean up
         deviceOS        = ([int]$device.OSVersion[5] -gt 49) ? "Windows 11" : "Windows 10"
-        deviceEnrollmentType = $device.DeviceEnrollmentType;
+        deviceEnrollmentType = $device.DeviceEnrollmentType
         complianceState = $device.ComplianceState
-        lastSync        = $device.LastSyncDateTime
-        userEmail       = $device.EmailAddress
+        lastSync        = $device.LastSyncDateTime   
     }
 
     $complianceCheckReport.Add($reportItem)
