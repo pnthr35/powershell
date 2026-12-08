@@ -17,6 +17,7 @@ foreach ($device in $devices) {
         deviceEnrollmentType = $device.DeviceEnrollmentType;
         complianceState = $device.ComplianceState
         lastSync        = $device.LastSyncDateTime
+        userEmail       = $device.EmailAddress
     }
 
     $complianceCheckReport.Add($reportItem)
